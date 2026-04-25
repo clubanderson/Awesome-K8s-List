@@ -21,3 +21,4 @@ List of resources for learning more abou Kubernetes
 
 ## Platforms
 - [Google's K8s Engine](https://cloud.google.com/kubernetes-engine/)
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
